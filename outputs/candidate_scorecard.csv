@@ -1,0 +1,31 @@
+candidate_id,candidate_name,role_id,role_title,current_stage,candidate_fit_score,startup_fit_score,role_fit_score,execution_score,risk_score,offer_readiness_score,recommended_decision,recommended_next_action
+C017,Riya Malhotra,R005,Product Operations Manager,First interview,87.9,90.0,92.5,90.0,10.0,89.1,Strong advance,Move to final founder interview and structured reference check.
+C027,Maya Thompson,R008,Founding Product Manager,First interview,86.6,90.0,85.0,90.0,10.0,88.5,Strong advance,Move to final founder interview and structured reference check.
+C001,Aarav Mehta,R001,Founding RevOps Operator,Screen,86.2,90.0,85.0,90.0,10.0,88.3,Strong advance,Move to final founder interview and structured reference check.
+C009,Isha Raman,R003,Founder Office Generalist,Screen,85.3,90.0,77.5,90.0,10.0,87.9,Strong advance,Move to final founder interview and structured reference check.
+C005,Priya Shah,R002,Founding Customer Success Lead,First interview,84.0,90.0,82.5,80.0,10.0,87.3,Strong advance,Move to final founder interview and structured reference check.
+C013,Tara Singh,R004,Founding Account Executive,First interview,80.6,82.5,82.5,80.0,10.0,82.8,Trial project first,Assign a narrow trial project with a 3 to 5 day deadline.
+C021,Farah Khan,R006,Data Analyst,Screen,80.5,80.0,85.0,80.0,10.0,82.7,Trial project first,Assign a narrow trial project with a 3 to 5 day deadline.
+C024,Victor Lane,R007,Support Operations Coordinator,Screen,79.8,73.8,90.0,80.0,10.0,82.4,Trial project first,Assign a narrow trial project with a 3 to 5 day deadline.
+C007,Meera Joshi,R002,Founding Customer Success Lead,Trial project,79.8,82.5,71.2,70.0,10.0,82.3,Advance with targeted check,Advance and test the weakest signal in the next interview.
+C015,Lina Morales,R004,Founding Account Executive,Trial project,79.2,87.5,62.5,70.0,10.0,85.0,Advance with targeted check,Advance and test the weakest signal in the next interview.
+C003,Leah Fernandez,R001,Founding RevOps Operator,Trial project,77.5,76.2,68.8,80.0,10.0,82.1,Advance with targeted check,Advance and test the weakest signal in the next interview.
+C029,Elena Petrova,R008,Founding Product Manager,Trial project,77.1,76.2,62.5,90.0,10.0,81.5,Advance with targeted check,Advance and test the weakest signal in the next interview.
+C019,Anika Patel,R005,Product Operations Manager,Trial project,75.4,82.5,62.5,70.0,10.0,75.4,Advance with targeted check,Advance and test the weakest signal in the next interview.
+C023,Sofia Chen,R006,Data Analyst,Screen,75.1,82.5,58.8,80.0,10.0,74.3,Trial project first,Assign a narrow trial project with a 3 to 5 day deadline.
+C011,Olivia Park,R003,Founder Office Generalist,Trial project,68.6,82.5,41.2,60.0,10.0,72.5,Advance with targeted check,Advance and test the weakest signal in the next interview.
+C010,Samir Kapoor,R003,Founder Office Generalist,First interview,67.8,66.2,60.0,90.0,35.0,67.5,Hold warm,Keep warm for later stage or better-matched role.
+C026,Arjun Nair,R007,Support Operations Coordinator,Screen,64.8,82.5,43.8,48.3,10.0,69.7,Hold warm,Keep warm for later stage or better-matched role.
+C025,Grace Miller,R007,Support Operations Coordinator,Trial project,62.3,45.0,83.8,70.0,55.0,56.2,Hold warm,Keep warm for later stage or better-matched role.
+C018,Henry Walsh,R005,Product Operations Manager,Screen,60.8,45.0,90.0,70.0,100.0,51.4,Founder review needed,Founder should review risks before any advance or offer decision.
+C022,Peter Novak,R006,Data Analyst,First interview,59.8,45.0,90.0,70.0,100.0,47.2,Founder review needed,Founder should review risks before any advance or offer decision.
+C006,Daniel Brooks,R002,Founding Customer Success Lead,Screen,58.9,45.0,76.2,70.0,85.0,53.5,Founder review needed,Founder should review risks before any advance or offer decision.
+C028,Rohan Desai,R008,Founding Product Manager,Screen,58.6,45.0,90.0,70.0,100.0,42.4,Founder review needed,Founder should review risks before any advance or offer decision.
+C002,Nora Bennett,R001,Founding RevOps Operator,First interview,56.6,45.0,83.8,70.0,100.0,41.5,Founder review needed,Founder should review risks before any advance or offer decision.
+C004,Marcus Iyer,R001,Founding RevOps Operator,Screen,56.4,58.8,52.5,48.3,30.0,61.9,Hold warm,Keep warm for later stage or better-matched role.
+C016,Andrew Kim,R004,Founding Account Executive,Screen,52.5,52.5,52.5,36.7,30.0,60.1,Reject,Reject with clear reason and update tracker.
+C014,Caleb Stone,R004,Founding Account Executive,Screen,51.5,45.0,76.2,58.3,100.0,32.4,Reject,Reject with clear reason and update tracker.
+C012,Neil Rao,R003,Founder Office Generalist,Screen,51.4,36.2,56.2,68.3,80.0,47.6,Reject,Reject with clear reason and update tracker.
+C030,Noah Reed,R008,Founding Product Manager,Rejected,42.8,36.2,52.5,48.3,100.0,41.8,Reject,Reject with clear reason and update tracker.
+C020,Jon Bell,R005,Product Operations Manager,Rejected,41.3,27.5,47.5,48.3,100.0,41.1,Reject,Reject with clear reason and update tracker.
+C008,Ethan Cole,R002,Founding Customer Success Lead,Rejected,40.8,36.2,38.8,48.3,100.0,40.9,Reject,Reject with clear reason and update tracker.

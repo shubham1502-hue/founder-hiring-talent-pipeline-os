@@ -1,0 +1,60 @@
+company_name: "Synthetic Seed Stage SaaS Co"
+stage: "Seed"
+team_size: 18
+business_model: "B2B SaaS with founder-led sales and implementation-heavy onboarding"
+current_hiring_goals:
+  - Reduce founder operating load
+  - Build repeatable GTM and customer systems
+  - Hire operators who can work without heavy process
+  - Avoid hiring for vague roles before outcomes are clear
+founder_operating_constraints:
+  - Founder is still close to sales, customer onboarding, product decisions, and hiring
+  - Managers are limited, so hires need ownership and ambiguity tolerance
+  - Budget is constrained and role clarity matters before opening searches
+hiring_budget_sensitivity: "High"
+priority_functions:
+  - RevOps
+  - Customer Success
+  - GTM
+  - Founder Office
+  - Product Operations
+roles_to_avoid_for_now:
+  - Large-company process managers
+  - Narrow specialists without clear 90-day outcomes
+  - Roles that can be automated or outsourced first
+startup_fit_definition: "Owns ambiguous work, ships quickly, communicates clearly, and improves the system without waiting for perfect process."
+ownership_signal_definition: "Evidence of independently owning outcomes, not just participating in a function or following a mature process."
+must_have_culture_signals:
+  - Ownership
+  - Slope
+  - Low ego
+  - Clear writing
+  - Bias to ship
+  - Customer proximity
+disqualifying_signals:
+  - Low ownership
+  - Cannot work with ambiguity
+  - Needs mature process before starting
+  - Weak written communication for an operator role
+  - High compensation mismatch without exceptional evidence
+trial_project_policy:
+  default_length: "3 to 5 business days"
+  use_when: "Signal is promising but proof, domain fit, startup fit, or execution evidence is unclear."
+  avoid_when: "Candidate has already shown relevant public proof of work and references are strong."
+reference_check_policy:
+  use_when: "Founder review, high risk flags, senior roles, customer-facing roles, high compensation, or offer-track candidates."
+  minimum_references_for_offer: 2
+offer_risk_thresholds:
+  low: 0
+  medium: 50
+  high: 75
+review_cadence:
+  weekly_hiring_review: "Friday"
+  founder_candidate_review: "Tuesday"
+tools_used:
+  - Google Sheets
+  - Notion
+  - LinkedIn
+  - Email
+  - Hiring tracker
+sensitive_data_note: "All included sample data is synthetic and fictionalized. Replace it with private company data only in a private fork."

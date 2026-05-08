@@ -1,0 +1,17 @@
+candidate_id,candidate_name,role_title,offer_readiness_score,compensation_fit,notice_period_fit,location_fit,risk_flags,offer_risk,recommended_offer_action
+C001,Aarav Mehta,Founding RevOps Operator,88.3,Fit,Fit,Remote ok,None,Low,Offer path can continue after references and final scorecard review.
+C002,Nora Bennett,Founding RevOps Operator,41.5,Check,Check,Remote ok,above budget; startup-fit risk; long notice,High,"Do not offer until founder reviews risk, references, compensation, and role fit."
+C003,Leah Fernandez,Founding RevOps Operator,82.1,Fit,Fit,Remote ok,None,Low,Offer path can continue after references and final scorecard review.
+C005,Priya Shah,Founding Customer Success Lead,87.3,Fit,Fit,Remote ok,None,Low,Offer path can continue after references and final scorecard review.
+C006,Daniel Brooks,Founding Customer Success Lead,53.5,Check,Fit,Remote ok,above budget; startup-fit risk,High,"Do not offer until founder reviews risk, references, compensation, and role fit."
+C007,Meera Joshi,Founding Customer Success Lead,82.3,Fit,Fit,Remote ok,None,Low,Offer path can continue after references and final scorecard review.
+C009,Isha Raman,Founder Office Generalist,87.9,Fit,Fit,Remote ok,None,Low,Offer path can continue after references and final scorecard review.
+C011,Olivia Park,Founder Office Generalist,72.5,Fit,Fit,Remote ok,None,Low,Offer path can continue after references and final scorecard review.
+C015,Lina Morales,Founding Account Executive,85.0,Fit,Fit,Remote ok,None,Low,Offer path can continue after references and final scorecard review.
+C017,Riya Malhotra,Product Operations Manager,89.1,Fit,Fit,Remote ok,None,Low,Offer path can continue after references and final scorecard review.
+C018,Henry Walsh,Product Operations Manager,51.4,Check,Check,Remote ok,above budget; startup-fit risk; long notice,High,"Do not offer until founder reviews risk, references, compensation, and role fit."
+C019,Anika Patel,Product Operations Manager,75.4,Fit,Fit,Remote ok,None,Low,Offer path can continue after references and final scorecard review.
+C022,Peter Novak,Data Analyst,47.2,Check,Check,Remote ok,above budget; long notice; startup-fit risk,High,"Do not offer until founder reviews risk, references, compensation, and role fit."
+C027,Maya Thompson,Founding Product Manager,88.5,Fit,Fit,Remote ok,None,Low,Offer path can continue after references and final scorecard review.
+C028,Rohan Desai,Founding Product Manager,42.4,Check,Check,Remote ok,above budget; startup-fit risk; long notice,High,"Do not offer until founder reviews risk, references, compensation, and role fit."
+C029,Elena Petrova,Founding Product Manager,81.5,Fit,Fit,Remote ok,None,Low,Offer path can continue after references and final scorecard review.

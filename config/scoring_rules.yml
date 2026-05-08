@@ -1,0 +1,39 @@
+score_version: "2026-05-08"
+methodology: "Transparent weighted scoring. Higher role priority, candidate fit, startup fit, and offer readiness scores are better. Higher risk score needs more review."
+weights:
+  role_urgency: 1.3
+  business_impact: 1.3
+  founder_time_impact: 1.2
+  manual_hours: 0.9
+  automation_alternative: 0.7
+  outsourcing_alternative: 0.6
+  ninety_day_outcome_clarity: 1.1
+  relevant_experience: 1.1
+  proof_of_work: 1.1
+  startup_experience: 1.0
+  ownership_signal: 1.4
+  ambiguity_signal: 1.2
+  execution_signal: 1.3
+  analytical_signal: 0.9
+  communication_signal: 1.0
+  domain_fit: 0.8
+  tool_fit: 0.6
+  compensation_fit: 0.6
+  notice_period_fit: 0.4
+  location_fit: 0.4
+  trial_project_score: 0.7
+  reference_signal: 0.8
+  risk_flags: 1.0
+category_thresholds:
+  role_priority:
+    hire_now: 80
+    start_search: 60
+    define_better_first: 40
+    delay_below: 40
+  offer_risk:
+    high: 75
+    medium: 50
+notes:
+  - Scores are deterministic and use only CSV fields plus this YAML file.
+  - Edit weights to match your hiring motion and risk tolerance.
+  - Review score_explanations.csv before making hiring decisions.
