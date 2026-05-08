@@ -2,7 +2,11 @@
 
 Turn messy hiring signals into role priorities, candidate scorecards, interview loops, trial projects, reference checks, and founder-ready hiring decisions.
 
-This helps founders decide what role to hire next, which candidates deserve founder review, which risks need evidence, and what to do this week. It is deterministic, offline-first, and built around CSV plus YAML inputs.
+Use this when hiring is moving through founder memory, scattered notes, inconsistent interviews, and unclear candidate evidence. It helps founders decide which role to hire now, which role to delay or solve differently, which candidates deserve founder review, which risks need evidence, and what to do this week.
+
+This is not an ATS. It is a founder operating system for role priority, candidate evaluation, interview signal, trial projects, reference checks, offer risk, 30-60-90 plans, and hiring decisions. It is deterministic, offline-first, and built around CSV plus YAML inputs.
+
+Replace two CSVs, edit one YAML file, run one command, and open the founder hiring memo.
 
 ## Founder quick read
 
@@ -22,6 +26,12 @@ Fastest path:
 3. Edit config/company_profile.yml.
 4. Run make run.
 5. Open outputs/founder_hiring_memo.md.
+
+What you are deciding:
+- Which roles should be active searches
+- Which roles should be automated, outsourced, delayed, merged, or redefined
+- Which candidates should advance, reject, hold warm, or complete a trial project
+- Which interview signals, references, and offer risks need owner action
 
 ## The founder problem
 
@@ -53,6 +63,8 @@ This repo turns hiring chaos into a founder-ready talent pipeline operating syst
 - Offer risk summary
 - 30-60-90 plan
 - Founder hiring memo
+
+The sample outputs are included so visitors can inspect the operating review before replacing the data.
 
 ## Before and after
 
@@ -235,17 +247,19 @@ All included sample data is synthetic and fictionalized.
 
 Open outputs/founder_hiring_memo.md first.
 
-- outputs/role_priority_scorecard.csv: Shows which roles to hire now, start searching for, define better, delay, automate, outsource, or merge.
-- outputs/candidate_scorecard.csv: Ranks candidates by candidate fit, startup fit, role fit, execution, risk, offer readiness, and next action.
-- outputs/founder_candidate_review_queue.csv: Lists candidates needing founder or hiring manager review, the question to answer, risk to check, owner, and due timing.
-- outputs/interview_loop_plan.csv: Recommends interview stages, interviewer roles, signals to test, exercises, pass signals, and red flags.
-- outputs/trial_project_queue.csv: Shows which candidates need trial projects, why, the brief, expected output, evaluation criteria, and timing.
-- outputs/reference_check_queue.csv: Identifies reference check priority, questions to ask, risks to validate, and owner.
-- outputs/offer_risk_summary.csv: Summarizes offer readiness, compensation fit, notice period fit, location fit, risk flags, and offer action.
-- outputs/thirty_sixty_ninety_plan.csv: Gives first 30, 60, and 90 day plans by role.
-- outputs/score_explanations.csv: Explains score drivers, risk drivers, recommendation reasons, and next actions.
-- outputs/founder_hiring_memo.md: Founder-ready weekly memo with roles, candidates, risks, trial projects, references, and next 7-day actions.
-- outputs/hiring_operating_review.md: Weekly hiring review agenda with decisions, owners, and tracker updates.
+| Output | Founder action |
+| --- | --- |
+| outputs/role_priority_scorecard.csv | Decide which roles to hire now, start searching for, define better, delay, automate, outsource, or merge |
+| outputs/candidate_scorecard.csv | Compare candidates by fit, startup fit, execution, risk, offer readiness, and next action |
+| outputs/founder_candidate_review_queue.csv | Review candidates needing founder or hiring manager judgment, risk checks, owners, and timing |
+| outputs/interview_loop_plan.csv | Assign interview stages, interviewer roles, signals to test, exercises, pass signals, and red flags |
+| outputs/trial_project_queue.csv | Send narrow trial projects with briefs, expected outputs, evaluation criteria, and due timing |
+| outputs/reference_check_queue.csv | Run reference checks with questions, risks to validate, priority, and owner |
+| outputs/offer_risk_summary.csv | Resolve compensation, notice period, location, risk flags, and offer action before offer |
+| outputs/thirty_sixty_ninety_plan.csv | Set first 30, 60, and 90 day expectations by role |
+| outputs/score_explanations.csv | Check score drivers, risk drivers, recommendation reasons, and next actions |
+| outputs/founder_hiring_memo.md | Run the weekly founder hiring review |
+| outputs/hiring_operating_review.md | Turn hiring decisions into owners, due dates, and tracker updates |
 
 ## How to trust the scores
 
@@ -260,6 +274,13 @@ The system is deterministic. It uses your CSV rows, config/company_profile.yml, 
 | Offer readiness score | Higher is better | Indicates whether the candidate is close to offer-ready after interviews, references, and trial work |
 
 Every score has a matching explanation in outputs/score_explanations.csv.
+
+Interview, trial project, and reference recommendations are also rule-based:
+- Interview loops come from the role function, role type, and startup-stage fit needed.
+- Trial projects are recommended when practical evidence is missing, startup fit is unclear, domain fit is weak, or the decision is not obvious.
+- Reference checks are prioritized for founder review, high-risk flags, senior roles, customer-facing roles, high compensation, and offer-track candidates.
+
+Use the scores to force better evidence. Do not use them as automatic hiring decisions.
 
 ## Example founder workflow
 

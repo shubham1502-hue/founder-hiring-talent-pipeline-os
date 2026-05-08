@@ -6,6 +6,12 @@
 - 20 candidates need founder or hiring manager review this week.
 - 16 candidates need trial projects and 16 need reference checks.
 
+## How to use this memo
+1. Confirm which roles are active searches and which should be solved differently.
+2. Review the founder candidate queue before adding new interviews.
+3. Assign each trial project, reference check, and offer risk to an owner.
+4. Update the hiring tracker with decision, next step, due timing, and evidence gap.
+
 ## Roles to hire now
 | role_title | function | role_priority_score | reason | next_step |
 | --- | --- | --- | --- | --- |
