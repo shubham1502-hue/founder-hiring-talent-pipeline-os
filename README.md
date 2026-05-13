@@ -2,6 +2,15 @@
 
 Turn messy hiring signals into role priorities, candidate scorecards, interview loops, trial projects, reference checks, and founder-ready hiring decisions.
 
+## Non-technical starting point
+
+If you are a founder and want the no-code version first, start with the matching kit in:
+[Founder OS Adoption Kit](https://github.com/shubham1502-hue/founder-os-adoption-kit)
+
+This repo is the deeper module. The adoption kit gives you the simple template, sample input, founder prompt, and sample output.
+
+Start with the [Hiring Bottleneck Kit](https://github.com/shubham1502-hue/founder-os-adoption-kit/tree/main/starter-kits/hiring-bottleneck-kit).
+
 Use this when hiring is moving through founder memory, scattered notes, inconsistent interviews, and unclear candidate evidence. It helps founders decide which role to hire now, which role to delay or solve differently, which candidates deserve founder review, which risks need evidence, and what to do this week.
 
 This is not an ATS. It is a founder operating system for role priority, candidate evaluation, interview signal, trial projects, reference checks, offer risk, 30-60-90 plans, and hiring decisions. It is deterministic, offline-first, and built around CSV plus YAML inputs.
