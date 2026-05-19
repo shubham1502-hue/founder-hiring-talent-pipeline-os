@@ -1,6 +1,28 @@
 # Founder Hiring Talent Pipeline OS
 
-Turn messy hiring signals into role priorities, candidate scorecards, interview loops, trial projects, reference checks, and founder-ready hiring decisions.
+Hiring operating system for founders who need to decide what role to hire, which candidates deserve review, and what evidence should drive the decision.
+
+Use this after the team has decided a capacity gap may need headcount. It is not an ATS. It is a founder decision layer for role priority, candidate signal, interview design, trial projects, references, offer risk, and first 90-day expectations.
+
+Replace two CSVs, edit one YAML file, run one command, and open the founder hiring memo.
+
+## Start here
+
+| Reader | Open first | Why | CTA |
+| --- | --- | --- | --- |
+| Founder | `outputs/founder_hiring_memo.md` | See role priorities, candidate decisions, risks, and next actions in one review. | Pick the role or candidate that needs founder judgment this week. |
+| Non-technical operator | `docs/role-scorecard-template.md` | Define roles before comparing candidates. | Copy the scorecard and map one open role. |
+| Technical operator | `Makefile` | See the demo, run, install, and test commands. | Run `make demo`, then inspect `outputs/role_priority_scorecard.csv`. |
+| Hiring manager | `outputs/score_explanations.csv` | See why role and candidate recommendations were assigned. | Review score explanations with the founder memo and candidate queue. |
+
+## Use this instead of adjacent repos when
+
+| If the operating problem is... | Use this repo | Use the adjacent repo instead when... |
+| --- | --- | --- |
+| A workflow or function likely needs headcount | Yes | Use `founder-ai-workflow-roi-os` first if automation, outsourcing, or documentation may solve it. |
+| Roles are vague and candidate evidence is inconsistent | Yes | Use an ATS only after the role, scorecard, and review cadence are clear. |
+| Founder needs a weekly hiring decision packet | Yes | Use `founder-weekly-operating-review-agent` when hiring is only one part of the weekly operating packet. |
+| The new hire needs onboarding after acceptance | No | Use the role outputs here as input to a 30-60-90 plan or onboarding tracker. |
 
 ## Non-technical starting point
 
@@ -10,12 +32,6 @@ If you are a founder and want the no-code version first, start with the matching
 This repo is the deeper module. The adoption kit gives you the simple template, sample input, founder prompt, and sample output.
 
 Start with the [Hiring Bottleneck Kit](https://github.com/shubham1502-hue/founder-os-adoption-kit/tree/main/starter-kits/hiring-bottleneck-kit).
-
-Use this when hiring is moving through founder memory, scattered notes, inconsistent interviews, and unclear candidate evidence. It helps founders decide which role to hire now, which role to delay or solve differently, which candidates deserve founder review, which risks need evidence, and what to do this week.
-
-This is not an ATS. It is a founder operating system for role priority, candidate evaluation, interview signal, trial projects, reference checks, offer risk, 30-60-90 plans, and hiring decisions. It is deterministic, offline-first, and built around CSV plus YAML inputs.
-
-Replace two CSVs, edit one YAML file, run one command, and open the founder hiring memo.
 
 ## Founder quick read
 
